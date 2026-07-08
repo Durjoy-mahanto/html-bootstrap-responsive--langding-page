@@ -10,7 +10,8 @@ A clean, modern, and fully responsive landing page built with **HTML5**, **Boots
 
 ## 📸 Preview
 
-![Uploading image.png…]()
+<img width="1920" height="3728" alt="image" src="https://github.com/user-attachments/assets/2987134a-f0b6-40f4-b92c-3c3a25ffa910" />
+
 
 
 ---
